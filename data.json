@@ -34,7 +34,8 @@
             "modalImage": "",
             "desc": "学生を中心に動くウェブメディア。企業提供記事も執筆。",
             "date": "2020 - Present",
-            "team": "Editor in Chief"
+            "team": "Editor in Chief",
+            "genre": "Web"
         },
         {
             "title": "Esports Club Founder",
@@ -43,7 +44,8 @@
             "modalImage": "",
             "desc": "部長としてチームを牽引。0から組織を作り上げる経験。",
             "date": "2022 - 2024",
-            "team": "Founder / Leader"
+            "team": "Founder / Leader",
+            "genre": "eスポーツ"
         },
         {
             "title": "詐欺鼠",
@@ -52,7 +54,8 @@
             "modalImage": "",
             "desc": "自分をポスターにするならという授業内で制作した作品。",
             "date": "2023.11",
-            "team": "Solo Design"
+            "team": "Solo Design",
+            "genre": "デザイン"
         },
         {
             "title": "2026 Blender",
@@ -61,7 +64,8 @@
             "modalImage": "https://i.ytimg.com/vi/uvpjFYJHFYc/hqdefault.jpg",
             "desc": "",
             "date": "2026",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "2025_10cut ムービー「ワープ」",
@@ -70,7 +74,8 @@
             "modalImage": "https://i.ytimg.com/vi/ozuJ5p_SNgs/hqdefault.jpg",
             "desc": "",
             "date": "2025",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "2024 1年生前期",
@@ -79,7 +84,8 @@
             "modalImage": "https://i.ytimg.com/vi/wpQOcATcQII/hqdefault.jpg",
             "desc": "",
             "date": "2024",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "2025 フィクションビデオレター",
@@ -88,7 +94,8 @@
             "modalImage": "https://i.ytimg.com/vi/JeQoCskj7nw/hqdefault.jpg",
             "desc": "",
             "date": "2025",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "野方の街を徘徊",
@@ -97,7 +104,8 @@
             "modalImage": "https://i.ytimg.com/vi/rM4dIMF81ew/hqdefault.jpg",
             "desc": "",
             "date": "",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "高校3年生 文化祭",
@@ -106,7 +114,8 @@
             "modalImage": "https://i.ytimg.com/vi/rKMXS9KZgpQ/hqdefault.jpg",
             "desc": "",
             "date": "",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "2025_フィクション課題_MB",
@@ -115,7 +124,8 @@
             "modalImage": "https://i.ytimg.com/vi/2lEcsWZTECE/hqdefault.jpg",
             "desc": "",
             "date": "2025",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         },
         {
             "title": "ドキュメンタリー 「竹浪」",
@@ -124,7 +134,8 @@
             "modalImage": "https://i.ytimg.com/vi/G2o-B9oZgvI/hqdefault.jpg",
             "desc": "",
             "date": "",
-            "team": "Video Work"
+            "team": "Video Work",
+            "genre": "映像"
         }
     ]
 }
